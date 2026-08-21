@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nakul Siddhu - Resume / Curriculum Vitae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-dark: #3730a3;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      line-height: 1.5;
+      padding: 30px 15px;
+    }
+
+    .resume-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 45px 50px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Print & Action Bar */
+    .action-bar {
+      max-width: 850px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-print {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s;
+    }
+
+    .btn-print:hover {
+      background: var(--primary-dark);
+    }
+
+    /* Header */
+    .header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    .name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      letter-spacing: -0.5px;
+    }
+
+    .title-sub {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-top: 2px;
+      margin-bottom: 10px;
+    }
+
+    .contact-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .contact-line a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .contact-line a:hover {
+      color: var(--primary);
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 22px;
+    }
+
+    .section-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary);
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+    }
+
+    .entry {
+      margin-bottom: 14px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .entry-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .entry-org {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .entry-date {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .entry-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .entry-desc ul {
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+
+    .entry-desc li {
+      margin-bottom: 3px;
+    }
+
+    /* Skills Grid */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    .skills-table td {
+      padding: 5px 0;
+      vertical-align: top;
+    }
+
+    .skill-cat {
+      width: 25%;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .skill-items {
+      width: 75%;
+      color: var(--text-muted);
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .action-bar {
+        display: none;
+      }
+      .resume-container {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Print & Navigation Actions -->
+  <div class="action-bar">
+    <a href="index.html" class="back-link">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      Back to Portfolio
+    </a>
+    <button class="btn-print" onclick="window.print()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <div class="resume-container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="name">NAKUL SIDDHU</h1>
+      <p class="title-sub">B.Tech in Computer Science & Engineering (AIML & Data Analytics)</p>
+      <div class="contact-line">
+        <span>📍 GLA University, Mathura, UP, India</span>
+        <span>✉️ <a href="mailto:nakul.siddhu_cs.aiml25@gla.ac.in">nakul.siddhu_cs.aiml25@gla.ac.in</a></span>
+        <span>👨‍🍳 <a href="https://www.codechef.com" target="_blank">CodeChef: @nakulsiddhu (3★)</a></span>
+        <span>⚡ <a href="https://leetcode.com" target="_blank">LeetCode Active</a></span>
+        <span>🌐 <a href="index.html">nakul.dev</a></span>
+      </div>
+    </header>
+
+    <!-- Education -->
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">GLA University, Mathura</span> — <span class="entry-org">B.Tech in Computer Science & Engineering (AIML)</span>
+          </div>
+          <span class="entry-date">2024 – 2028 (2nd Year)</span>
+        </div>
+        <div class="entry-desc">
+          Relevant Coursework: Data Structures & Algorithms, Database Management Systems (DBMS), Data Analytics for AI, Data Engineering, Object-Oriented Programming with Java/Python, Linear Algebra & Calculus.
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">Senior Secondary School</span> — <span class="entry-org">Science Stream (PCM & Computer Science)</span>
+          </div>
+          <span class="entry-date">Completed with Distinction</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <table class="skills-table">
+        <tr>
+          <td class="skill-cat">Languages:</td>
+          <td class="skill-items">Python, Java, C, SQL (MySQL, T-SQL), JavaScript, HTML5, CSS3</td>
+        </tr>
+        <tr>
+          <td class="skill-cat">Data & Analytics:</td>
+          <td class="skill-items">Pandas, NumPy, Matplotlib, Seaborn, Power BI, Apache Airflow, ETL Pipelines, Excel</td>
+        </tr>
+        <tr>
+          <td class="skill-cat">Databases & Cloud:</td>
+          <td class="skill-items">MySQL Workbench, SQL Server (SSMS), Microsoft Azure Fundamentals, Relational Schema Design</td>
+        </tr>
+        <tr>
+          <td class="skill-cat">Tools & Platforms:</td>
+          <td class="skill-items">Git, GitHub, VS Code, Jupyter Notebooks, CodeChef (3★ Division 3), LeetCode</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Projects -->
+    <section class="section">
+      <h2 class="section-title">Featured Projects</h2>
+      
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">DataFlow - Stream Data Pipeline & Anomaly Engine</span>
+          <span class="entry-date">Apache Airflow, Python, Kafka, SQL</span>
+        </div>
+        <div class="entry-desc">
+          <ul>
+            <li>Architected an end-to-end stream data pipeline for real-time IoT smart-meter sensor ingestion and processing.</li>
+            <li>Designed automated DAG workflows in Apache Airflow for data cleaning, transformation, and anomaly detection.</li>
+            <li>Integrated persistent storage layers across relational and analytical database warehouses with strict schema validation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">AuraAI - Facial & Emotion Intelligence Platform</span>
+          <span class="entry-date">Python, OpenCV, TensorFlow, NumPy</span>
+        </div>
+        <div class="entry-desc">
+          <ul>
+            <li>Developed a computer vision system capturing live video feeds to detect human facial bounds with low latency.</li>
+            <li>Implemented deep learning multi-class emotion classification models with high inference accuracy.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">InsightMart - Retail & Performance Analytics Dashboard</span>
+          <span class="entry-date">Power BI, Pandas, Seaborn, MySQL</span>
+        </div>
+        <div class="entry-desc">
+          <ul>
+            <li>Engineered automated data processing scripts for multi-source sales and student performance metrics.</li>
+            <li>Created interactive Power BI dashboards with real-time KPI tracking, drill-down analytics, and visual summaries.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section">
+      <h2 class="section-title">Certifications & Achievements</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Microsoft Azure Fundamentals (AZ-900)</span>
+          <span class="entry-date">Credential ID: GLA-AZ900-8821</span>
+        </div>
+        <div class="entry-desc">Mastered core Azure cloud architectural components, networking security, and governance models.</div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Data Analytics & Machine Learning Specialization</span>
+          <span class="entry-date">GLA University AI Bootcamp (GLA-DA-AI-2026)</span>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Database Management Systems & SQL Mastery</span>
+          <span class="entry-date">Course: BCSC0802 (GLA-DBMS-5542)</span>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">CodeChef 3★ Competitive Coder</span>
+          <span class="entry-date">Active Contest Participant</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

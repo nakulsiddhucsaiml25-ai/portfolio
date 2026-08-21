@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Nakul Siddhu - Second-year B.Tech Student at GLA University, Aspiring Data Engineer & AI Specialist. Projects, Skills, CodeChef, LeetCode, Resume, and Certifications.">
+  <meta name="keywords" content="Nakul Siddhu, Portfolio, GLA University, Resume, Data Engineering, AI/ML, CodeChef, LeetCode, Python, Java, SQL, Cloud">
+  <meta name="author" content="Nakul Siddhu">
+  <title>Nakul Siddhu | B.Tech CSE & Data Engineering Portfolio</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts: Outfit & Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+  <!-- Ambient Background Orbs -->
+  <div class="glow-wrapper" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logo-link">
+        <div class="logo-icon-box">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="url(#logo-grad)" />
+            <text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" fill="white" font-family="'Outfit', sans-serif" font-weight="800" font-size="15">NS</text>
+            <defs>
+              <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3b82f6" />
+                <stop offset="1" stop-color="#6366f1" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">Nakul.dev</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-links" id="nav-links">
+        <ul>
+          <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+          <li><a href="#coding-profiles" class="nav-link" id="nav-coding-profiles">Coding Profiles</a></li>
+          <li><a href="#certificates" class="nav-link" id="nav-certificates">Certificates</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Action Buttons -->
+      <div class="nav-actions">
+        <!-- Direct Header Resume Button -->
+        <a href="resume.html" target="_blank" class="btn btn-header-resume" id="header-resume-btn" title="View / Print Resume">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10 9 9 9 8 9"></polyline>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <!-- Theme Toggle Switch -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Mobile Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-left">
+          <div class="hero-tagline">
+            <span class="hero-tagline-dot"></span>
+            <span>Welcome to My Portfolio</span>
+          </div>
+          <h1 class="hero-title">Hi, I'm <br><span class="glow-text">Nakul Siddhu</span></h1>
+          <p class="hero-subtitle">Second-year B.Tech Student at GLA University</p>
+          <p class="hero-description">
+            Aspiring Data Engineer and AI/ML developer focused on designing stream data pipelines, machine learning analytics, and competitive algorithmic problem solving on CodeChef & LeetCode.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary" id="hero-btn-contact">
+              <span>Get In Touch</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary" id="hero-btn-projects">View Projects</a>
+            <a href="resume.html" target="_blank" class="btn btn-resume-cta" id="hero-btn-resume" title="View / Download Resume">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Resume / CV</span>
+            </a>
+          </div>
+
+          <!-- Quick Social & Coding Profiles Chips -->
+          <div class="hero-social-quick">
+            <a href="https://www.codechef.com" target="_blank" rel="noopener noreferrer" class="quick-chip codechef-chip" title="CodeChef Profile" id="hero-codechef-chip">
+              <span class="chip-dot"></span>
+              <span>👨‍🍳 CodeChef (3★)</span>
+            </a>
+            <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="quick-chip leetcode-chip" title="LeetCode Profile" id="hero-leetcode-chip">
+              <span class="chip-dot-leetcode"></span>
+              <span>⚡ LeetCode</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="quick-chip" title="GitHub">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="quick-chip" title="LinkedIn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:nakul.siddhu_cs.aiml25@gla.ac.in" class="quick-chip mail-chip" title="Official GLA Email">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>nakul.siddhu_cs.aiml25@gla.ac.in</span>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-image-wrapper reveal-right">
+          <div class="hero-image-card">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="title-bar-text">nakul_profile.py</span>
+              <span class="title-bar-lang">Python 3.14</span>
+            </div>
+            <div class="code-editor-content">
+              <pre><code><span class="keyword">class</span> <span class="class-name">Developer</span>:
+    <span class="keyword">def</span> <span class="method">__init__</span>(self):
+        self.name = <span class="string">"Nakul Siddhu"</span>
+        self.email = <span class="string">"nakul.siddhu_cs.aiml25@gla.ac.in"</span>
+        self.role = <span class="string">"B.Tech CSE Student & Developer"</span>
+        self.college = <span class="string">"GLA University, Mathura"</span>
+        self.year = <span class="number">2</span>
+        self.resume = <span class="string">"Available (resume.html)"</span>
+        self.profiles = {
+            <span class="string">"CodeChef"</span>: <span class="string">"3★ Division 3"</span>,
+            <span class="string">"LeetCode"</span>: <span class="string">"Active Problem Solver"</span>
+        }
+        self.focus = [
+            <span class="string">"Data Engineering"</span>,
+            <span class="string">"Data Analytics for AI"</span>,
+            <span class="string">"Competitive Algorithms"</span>
+        ]
+
+    <span class="keyword">def</span> <span class="method">get_status</span>(self):
+        <span class="keyword">return</span> <span class="string">"Building reliable pipelines & scalable algorithms."</span>
+
+<span class="builtin">print</span>(Developer().get_status())</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator-wrapper">
+        <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+          <span class="mouse">
+            <span class="wheel"></span>
+          </span>
+          <span class="arrow"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title reveal-up">About Me</h2>
+          <div class="section-divider reveal-up"></div>
+          <p class="section-subtitle reveal-up">Academic background, technical focus, and journey</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <h3>My Journey</h3>
+            <p>
+              I'm <strong>Nakul Siddhu</strong>, a second-year B.Tech student in Computer Science & Engineering specializing in Artificial Intelligence & Data Analytics at <strong>GLA University</strong>.
+            </p>
+            <p>
+              My journey in tech began with algorithmic curiosity and hands-on coding. I enjoy creating practical systems, solving competitive programming problems, and diving deep into technologies like Python, Java, SQL Server, MySQL, Apache Airflow, Pandas, Power BI, and Cloud Computing.
+            </p>
+            <p>
+              I focus on engineering high-throughput data processing pipelines, analyzing datasets for actionable machine learning intelligence, and continuously refining my analytical problem-solving skills across competitive coding platforms like CodeChef and LeetCode.
+            </p>
+            
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="number">2nd</span>
+                <span class="label">Year Student</span>
+              </div>
+              <div class="highlight-item">
+                <span class="number">GLA</span>
+                <span class="label">University</span>
+              </div>
+              <div class="highlight-item">
+                <span class="number">Data & AI</span>
+                <span class="label">Specialization</span>
+              </div>
+            </div>
+
+            <!-- About Section Resume Action Button -->
+            <div class="about-resume-cta-wrap">
+              <a href="resume.html" target="_blank" class="btn btn-primary" id="about-btn-resume">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+                <span>View Full Resume (PDF)</span>
+              </a>
+            </div>
+          </div>
+          
+          <div class="about-education-card reveal-right">
+            <div class="education-header">
+              <div class="edu-icon-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Academic Profile</h3>
+                <p class="edu-sub">Higher Education & Foundation</p>
+              </div>
+            </div>
+            <div class="education-timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <h4>B.Tech in Computer Science & Engineering</h4>
+                  <p class="timeline-institution">GLA University, Mathura</p>
+                  <p class="timeline-duration">2024 - 2028 (Current Status: 2nd Year)</p>
+                  <p class="timeline-desc">
+                    Comprehensive study of Data Structures, Design & Analysis of Algorithms, Database Management Systems (DBMS), Data Analytics for AI, Data Engineering pipelines, and Object-Oriented Programming.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <h4>Senior Secondary / High School</h4>
+                  <p class="timeline-institution">Science Stream (PCM & Computer Science)</p>
+                  <p class="timeline-duration">Completed with Distinction</p>
+                  <p class="timeline-desc">
+                    Built strong foundations in Advanced Mathematics (Calculus & Linear Algebra), Physics, and algorithmic logic.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <div class="container section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title reveal-up">Skills & Expertise</h2>
+          <div class="section-divider reveal-up"></div>
+          <p class="section-subtitle reveal-up">Technologies, programming languages, and tools I use</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages Card -->
+          <div class="skills-card reveal-up">
+            <div class="card-icon-wrapper lang-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Core Languages</h3>
+            <p class="skills-card-desc">Foundational, object-oriented, and scripting languages for algorithm design.</p>
+            <div class="skills-list">
+              <div class="skill-tag text-highlight">
+                <span class="tag-icon">🐍</span>
+                <span class="tag-name">Python</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">☕</span>
+                <span class="tag-name">Java</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">⚡</span>
+                <span class="tag-name">C Programming</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">🗄️</span>
+                <span class="tag-name">SQL</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">🌐</span>
+                <span class="tag-name">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Engineering & Analytics Card -->
+          <div class="skills-card reveal-up" id="data-engineering-card">
+            <div class="card-icon-wrapper py-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3>Data Analytics & AI</h3>
+            <p class="skills-card-desc">Data processing, mathematical computing, and business intelligence.</p>
+            <div class="skills-list">
+              <div class="skill-tag pandas">
+                <span class="tag-icon">📊</span>
+                <span class="tag-name">Pandas</span>
+              </div>
+              <div class="skill-tag numpy">
+                <span class="tag-icon">🔢</span>
+                <span class="tag-name">NumPy</span>
+              </div>
+              <div class="skill-tag matplotlib">
+                <span class="tag-icon">📈</span>
+                <span class="tag-name">Matplotlib & Seaborn</span>
+              </div>
+              <div class="skill-tag powerbi">
+                <span class="tag-icon">📉</span>
+                <span class="tag-name">Power BI</span>
+              </div>
+              <div class="skill-tag airflow">
+                <span class="tag-icon">🌪️</span>
+                <span class="tag-name">Apache Airflow</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases & Cloud Card -->
+          <div class="skills-card cloud-card reveal-up">
+            <div class="card-icon-wrapper cloud-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>Databases & Cloud</h3>
+            <p class="skills-card-desc">Relational database systems, cloud infrastructure, and tools.</p>
+            <div class="skills-list">
+              <div class="skill-tag text-highlight">
+                <span class="tag-icon">🐬</span>
+                <span class="tag-name">MySQL Workbench</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">💾</span>
+                <span class="tag-name">SQL Server (SSMS)</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">☁️</span>
+                <span class="tag-name">Azure Cloud</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">🏷️</span>
+                <span class="tag-name">HTML5 / CSS3</span>
+              </div>
+              <div class="skill-tag">
+                <span class="tag-icon">🔧</span>
+                <span class="tag-name">Git & GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <div class="container section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title reveal-up">Featured Projects</h2>
+          <div class="section-divider reveal-up"></div>
+          <p class="section-subtitle reveal-up">Key data engineering, analytics, and software applications</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: DataFlow Pipeline -->
+          <div class="project-card reveal-up">
+            <div class="project-img-container">
+              <svg class="project-placeholder-svg" width="100%" height="180" viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#1e293b"/>
+                <circle cx="90" cy="90" r="26" fill="#334155" stroke="#3b82f6" stroke-width="2"/>
+                <text x="90" y="94" text-anchor="middle" fill="#f8fafc" font-family="'Fira Code', monospace" font-size="11" font-weight="600">INGEST</text>
+                
+                <line x1="120" y1="90" x2="170" y2="90" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4 4"/>
+                <polygon points="170,86 178,90 170,94" fill="#3b82f6"/>
+
+                <rect x="180" y="68" width="60" height="44" rx="6" fill="#334155" stroke="#3b82f6" stroke-width="2"/>
+                <text x="210" y="94" text-anchor="middle" fill="#f8fafc" font-family="'Fira Code', monospace" font-size="11" font-weight="600">AIRFLOW</text>
+
+                <line x1="242" y1="90" x2="290" y2="90" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4 4"/>
+                <polygon points="290,86 298,90 290,94" fill="#3b82f6"/>
+
+                <circle cx="320" cy="90" r="26" fill="#334155" stroke="#3b82f6" stroke-width="2"/>
+                <text x="320" y="94" text-anchor="middle" fill="#f8fafc" font-family="'Fira Code', monospace" font-size="11" font-weight="600">STORE</text>
+
+                <text x="50%" y="152" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="'Inter', sans-serif" font-weight="600" font-size="13">DataFlow Stream Pipeline</text>
+              </svg>
+              <div class="project-status-badge status-active">Featured</div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Airflow</span>
+                <span>Kafka</span>
+                <span>SQL</span>
+              </div>
+              <h3>DataFlow - Stream Data Pipeline & Anomaly Engine</h3>
+              <p>
+                A real-time stream data pipeline designed for IoT smart-meter sensor ingestion. Utilizes DAG scheduling in Apache Airflow, automated anomaly detection, and unified storage in relational and NoSQL databases.
+              </p>
+              <div class="project-footer">
+                <span class="project-duration">Data Engineering</span>
+                <a href="#contact" class="project-link" aria-label="Inquire about DataFlow">
+                  <span>Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: AuraAI Face Sentiment Analyzer -->
+          <div class="project-card reveal-up">
+            <div class="project-img-container">
+              <svg class="project-placeholder-svg" width="100%" height="180" viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#1e293b"/>
+                <circle cx="200" cy="80" r="38" fill="none" stroke="#64748b" stroke-width="2"/>
+                <path d="M180 92 Q200 110 220 92" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="188" cy="72" r="4" fill="#38bdf8"/>
+                <circle cx="212" cy="72" r="4" fill="#38bdf8"/>
+                <rect x="155" y="35" width="90" height="90" rx="8" fill="none" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="5 5"/>
+                <text x="50%" y="152" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="'Inter', sans-serif" font-weight="600" font-size="13">AuraAI Vision Intelligence</text>
+              </svg>
+              <div class="project-status-badge">AI / ML</div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>OpenCV</span>
+                <span>TensorFlow</span>
+                <span>NumPy</span>
+              </div>
+              <h3>AuraAI - Face & Emotion Intelligence System</h3>
+              <p>
+                An end-to-end computer vision and deep learning system that detects facial landmarks from live video feeds and runs multi-class emotion classification in real time with high accuracy.
+              </p>
+              <div class="project-footer">
+                <span class="project-duration">Computer Vision</span>
+                <a href="#contact" class="project-link" aria-label="Inquire about AuraAI">
+                  <span>Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: InsightMart Analytics -->
+          <div class="project-card reveal-up">
+            <div class="project-img-container">
+              <svg class="project-placeholder-svg" width="100%" height="180" viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#1e293b"/>
+                <rect x="135" y="100" width="20" height="35" rx="2" fill="#64748b"/>
+                <rect x="165" y="80" width="20" height="55" rx="2" fill="#64748b"/>
+                <rect x="195" y="60" width="20" height="75" rx="2" fill="#3b82f6"/>
+                <rect x="225" y="70" width="20" height="65" rx="2" fill="#64748b"/>
+                <rect x="255" y="45" width="20" height="90" rx="2" fill="#3b82f6"/>
+                <polyline points="145,95 175,75 205,55 235,65 265,40" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                <text x="50%" y="155" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="'Inter', sans-serif" font-weight="600" font-size="13">InsightMart Analytics</text>
+              </svg>
+              <div class="project-status-badge">Analytics</div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Power BI</span>
+                <span>Pandas</span>
+                <span>Seaborn</span>
+                <span>MySQL</span>
+              </div>
+              <h3>InsightMart - Performance & Retail Analytics</h3>
+              <p>
+                An interactive data analytics and visualization dashboard built for multi-source sales and performance data. Features automated ETL workflows, predictive customer segmentation, and visual KPI tracking.
+              </p>
+              <div class="project-footer">
+                <span class="project-duration">BI & Analytics</span>
+                <a href="#contact" class="project-link" aria-label="Inquire about InsightMart">
+                  <span>Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coding Profiles Section (Clean CodeChef + LeetCode Platforms) -->
+    <section class="codechef" id="coding-profiles">
+      <div class="container section-container">
+        <div class="section-header text-center">
+          <div class="badge-codechef-pill reveal-up">
+            <span class="codechef-icon">⚡</span>
+            <span>Competitive Programming</span>
+          </div>
+          <h2 class="section-title reveal-up">Coding Platforms & Solver Analytics</h2>
+          <div class="section-divider reveal-up"></div>
+          <p class="section-subtitle reveal-up">Live problem solving statistics across CodeChef and LeetCode</p>
+        </div>
+
+        <!-- Platform Switcher Tabs -->
+        <div class="platform-tabs-wrapper reveal-up">
+          <button class="platform-tab-btn active" id="tab-codechef" data-target="dashboard-codechef">
+            <span class="tab-emoji">👨‍🍳</span>
+            <span>CodeChef Activity</span>
+            <span class="tab-badge">3★</span>
+          </button>
+          <button class="platform-tab-btn" id="tab-leetcode" data-target="dashboard-leetcode">
+            <span class="tab-emoji">⚡</span>
+            <span>LeetCode Solver</span>
+            <span class="tab-badge badge-leetcode-tab">Active</span>
+          </button>
+        </div>
+
+        <!-- TOP Direct Action Buttons -->
+        <div class="profile-cta-buttons-bar reveal-up">
+          <a href="https://www.codechef.com" target="_blank" rel="noopener noreferrer" class="btn btn-codechef-action" id="btn-main-codechef">
+            <span class="btn-icon">👨‍🍳</span>
+            <span>Open CodeChef Profile</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          </a>
+          <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="btn btn-leetcode-action" id="btn-main-leetcode">
+            <span class="btn-icon">⚡</span>
+            <span>Open LeetCode Profile</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          </a>
+        </div>
+
+        <!-- 1. CODECHEF DASHBOARD -->
+        <div class="codechef-dashboard active reveal-up" id="dashboard-codechef">
+          
+          <div class="codechef-main-card">
+            <!-- Profile Summary -->
+            <div class="profile-summary">
+              <div class="avatar-icon codechef-avatar">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <polyline points="16 11 18 13 22 9"></polyline>
+                </svg>
+              </div>
+              <div class="profile-info-group">
+                <div class="handle-row">
+                  <h3 id="codechef-handle-title"><a href="https://www.codechef.com" target="_blank" rel="noopener noreferrer" id="codechef-profile-link" class="codechef-profile-link">@nakulsiddhu</a></h3>
+                  <div class="star-rating" id="codechef-stars" title="CodeChef Star Rating">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                  </div>
+                </div>
+                <div class="badge-tags-group">
+                  <span class="profile-status-badge">Division 3</span>
+                  <span class="profile-status-badge badge-active">Contest Active</span>
+                  <span class="profile-status-badge">GLA University</span>
+                </div>
+              </div>
+              
+              <div class="ranking-badge-box">
+                <div class="rank-item">
+                  <span class="rank-label">Rating:</span>
+                  <strong class="rank-val highlight" id="codechef-rating">1620</strong>
+                </div>
+                <div class="rank-item">
+                  <span class="rank-label">Global Rank:</span>
+                  <strong class="rank-val" id="codechef-global-rank">Top 15%</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stats Ring & Acceptance Container -->
+            <div class="stats-total-container">
+              <div class="radial-progress-large" id="total-solved-ring">
+                <svg width="160" height="160" viewBox="0 0 180 180">
+                  <circle class="bg" cx="90" cy="90" r="75"></circle>
+                  <circle class="progress codechef-progress" cx="90" cy="90" r="75" id="codechef-progress-circle"></circle>
+                </svg>
+                <div class="radial-label">
+                  <span class="value" id="codechef-total-solved">260</span>
+                  <span class="total">/ <span id="codechef-total-target">500</span> Solved</span>
+                </div>
+              </div>
+
+              <div class="acceptance-rate-card">
+                <span class="rate-label">Contest Rating & Accuracy</span>
+                <div class="rating-tier-row">
+                  <span class="rate-value" id="codechef-peak-rating">1620 Peak</span>
+                  <span class="tier-chip">3★ Coder</span>
+                </div>
+                <span class="points-label">Accuracy Rate: <strong id="codechef-accuracy">84.2%</strong></span>
+                <span class="points-label">Total Submissions: <strong id="codechef-submissions">385+</strong></span>
+                
+                <div class="codechef-cta-actions">
+                  <a href="https://www.codechef.com" target="_blank" rel="noopener noreferrer" id="codechef-btn-link" class="btn btn-primary btn-sm">
+                    <span>View Profile</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                  <button class="btn btn-ghost btn-sm" id="btn-edit-codechef-handle" title="Change Handles">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                      <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                    <span>Custom Handle</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Difficulty Breakdown Cards -->
+          <div class="difficulty-breakdown">
+            <!-- Easy Card -->
+            <div class="diff-card easy">
+              <div class="diff-header">
+                <span class="diff-dot easy-dot"></span>
+                <h4>Easy / 500-1200</h4>
+                <span class="ratio"><span id="codechef-easy-solved">145</span> / <span id="codechef-easy-total">200</span></span>
+              </div>
+              <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill easy-fill" id="codechef-easy-bar" style="width: 72.5%;"></div>
+              </div>
+            </div>
+
+            <!-- Medium Card -->
+            <div class="diff-card medium">
+              <div class="diff-header">
+                <span class="diff-dot medium-dot"></span>
+                <h4>Medium / 1200-1600</h4>
+                <span class="ratio"><span id="codechef-medium-solved">85</span> / <span id="codechef-medium-total">150</span></span>
+              </div>
+              <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill medium-fill" id="codechef-medium-bar" style="width: 56.6%;"></div>
+              </div>
+            </div>
+
+            <!-- Hard Card -->
+            <div class="diff-card hard">
+              <div class="diff-header">
+                <span class="diff-dot hard-dot"></span>
+                <h4>Hard / 1600+</h4>
+                <span class="ratio"><span id="codechef-hard-solved">30</span> / <span id="codechef-hard-total">100</span></span>
+              </div>
+              <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill hard-fill" id="codechef-hard-bar" style="width: 30%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 2. LEETCODE DASHBOARD -->
+        <div class="codechef-dashboard hidden reveal-up" id="dashboard-leetcode">
+          
+          <div class="codechef-main-card">
+            <!-- Profile Summary -->
+            <div class="profile-summary">
+              <div class="avatar-icon leetcode-avatar">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <div class="profile-info-group">
+                <div class="handle-row">
+                  <h3 id="leetcode-handle-title"><a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" id="leetcode-profile-link" class="codechef-profile-link">@nakulsiddhu</a></h3>
+                  <span class="leetcode-badge-gold">LeetCode Solver</span>
+                </div>
+                <div class="badge-tags-group">
+                  <span class="profile-status-badge">Algorithms</span>
+                  <span class="profile-status-badge badge-active">Daily Streak</span>
+                </div>
+              </div>
+              
+              <div class="ranking-badge-box">
+                <div class="rank-item">
+                  <span class="rank-label">Rating:</span>
+                  <strong class="rank-val highlight-gold" id="leetcode-rating">1720</strong>
+                </div>
+                <div class="rank-item">
+                  <span class="rank-label">Global Rank:</span>
+                  <strong class="rank-val" id="leetcode-global-rank">Top 12%</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stats Ring & Acceptance Container -->
+            <div class="stats-total-container">
+              <div class="radial-progress-large" id="leetcode-solved-ring">
+                <svg width="160" height="160" viewBox="0 0 180 180">
+                  <circle class="bg" cx="90" cy="90" r="75"></circle>
+                  <circle class="progress leetcode-progress" cx="90" cy="90" r="75" id="leetcode-progress-circle"></circle>
+                </svg>
+                <div class="radial-label">
+                  <span class="value" id="leetcode-total-solved">185</span>
+                  <span class="total">/ <span id="leetcode-total-target">3300</span> Solved</span>
+                </div>
+              </div>
+
+              <div class="acceptance-rate-card">
+                <span class="rate-label">Acceptance Rate & Submissions</span>
+                <div class="rating-tier-row">
+                  <span class="rate-value" id="leetcode-acceptance">68.4%</span>
+                  <span class="tier-chip">Knight Track</span>
+                </div>
+                <span class="points-label">Reputation: <strong id="leetcode-reputation">340+</strong></span>
+                <span class="points-label">Total Submissions: <strong id="leetcode-submissions">420+</strong></span>
+                
+                <div class="codechef-cta-actions">
+                  <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" id="leetcode-btn-link" class="btn btn-leetcode-action btn-sm">
+                    <span>View LeetCode Profile</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                  <button class="btn btn-ghost btn-sm" id="btn-edit-leetcode-handle" title="Change Handles">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                      <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                    <span>Custom Handle</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Difficulty Breakdown Cards -->
+          <div class="difficulty-breakdown">
+            <!-- Easy Card -->
+            <div class="diff-card easy">
+              <div class="diff-header">
+                <span class="diff-dot easy-dot"></span>
+                <h4>Easy</h4>
+                <span class="ratio"><span id="leetcode-easy-solved">95</span> / <span id="leetcode-easy-total">850</span></span>
+              </div>
+              <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill easy-fill" id="leetcode-easy-bar" style="width: 58%;"></div>
+              </div>
+            </div>
+
+            <!-- Medium Card -->
+            <div class="diff-card medium">
+              <div class="diff-header">
+                <span class="diff-dot medium-dot"></span>
+                <h4>Medium</h4>
+                <span class="ratio"><span id="leetcode-medium-solved">72</span> / <span id="leetcode-medium-total">1750</span></span>
+              </div>
+              <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill medium-fill" id="leetcode-medium-bar" style="width: 42%;"></div>
+              </div>
+            </div>
+
+            <!-- Hard Card -->
+            <div class="diff-card hard">
+              <div class="diff-header">
+                <span class="diff-dot hard-dot"></span>
+                <h4>Hard</h4>
+                <span class="ratio"><span id="leetcode-hard-solved">18</span> / <span id="leetcode-hard-total">750</span></span>
+              </div>
+              <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill hard-fill" id="leetcode-hard-bar" style="width: 24%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Handle Customizer Prompt (Interactive popup) -->
+        <div class="handle-customizer-bar hidden" id="handle-customizer-bar">
+          <label for="input-custom-handle">Enter your CodeChef & LeetCode Handle:</label>
+          <div class="handle-input-group">
+            <input type="text" id="input-custom-handle" placeholder="e.g. nakulsiddhu" value="nakulsiddhu">
+            <button class="btn btn-primary btn-sm" id="btn-save-handle">Update Links</button>
+            <button class="btn btn-secondary btn-sm" id="btn-cancel-handle">Cancel</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certificates" id="certificates">
+      <div class="container section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title reveal-up">Certifications</h2>
+          <div class="section-divider reveal-up"></div>
+          <p class="section-subtitle reveal-up">Credentials earned from Cloud, AI, and Database programs</p>
+        </div>
+
+        <div class="certificates-grid">
+          <!-- Cert 1: Azure AZ-900 -->
+          <div class="cert-card reveal-up">
+            <div class="cert-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <div class="cert-details">
+              <span class="cert-issuer">Microsoft</span>
+              <h3>Azure Fundamentals (AZ-900)</h3>
+              <p class="cert-meta">Issued: May 2026 • Credential ID: GLA-AZ900-8821</p>
+              <button class="btn btn-primary btn-sm btn-verify" data-cert-id="az900" data-cert-title="Microsoft Certified: Azure Fundamentals (AZ-900)" data-cert-issuer="Microsoft" data-cert-key="GLA-AZ900-8821" data-cert-date="May 2026" data-cert-org="Microsoft & GLA University">Verify Credentials</button>
+            </div>
+          </div>
+
+          <!-- Cert 2: Data Analytics & AI Specialization -->
+          <div class="cert-card reveal-up">
+            <div class="cert-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <div class="cert-details">
+              <span class="cert-issuer">GLA University AI Bootcamp</span>
+              <h3>Data Analytics & Machine Learning</h3>
+              <p class="cert-meta">Issued: 2026 • Credential ID: GLA-DA-AI-2026</p>
+              <button class="btn btn-primary btn-sm btn-verify" data-cert-id="da-ai" data-cert-title="Data Analytics & AI Specialization Certificate" data-cert-issuer="GLA University Bootcamp" data-cert-key="GLA-DA-AI-2026" data-cert-date="Feb 2026" data-cert-org="GLA University Department of Computer Science">Verify Credentials</button>
+            </div>
+          </div>
+
+          <!-- Cert 3: DBMS & SQL Mastery -->
+          <div class="cert-card reveal-up">
+            <div class="cert-icon-box">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <div class="cert-details">
+              <span class="cert-issuer">GLA Computer Science</span>
+              <h3>Database Management & SQL Systems</h3>
+              <p class="cert-meta">Course: BCSC0802 • Credential ID: GLA-DBMS-5542</p>
+              <button class="btn btn-primary btn-sm btn-verify" data-cert-id="dbms" data-cert-title="Database Systems & SQL Optimization Mastery" data-cert-issuer="GLA University CS Faculty" data-cert-key="GLA-DBMS-5542" data-cert-date="Jan 2026" data-cert-org="GLA University">Verify Credentials</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title reveal-up">Contact Me</h2>
+          <div class="section-divider reveal-up"></div>
+          <p class="section-subtitle reveal-up">Let's connect and build something impactful together</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Cards -->
+          <div class="contact-info reveal-left">
+            <h3>Get In Touch</h3>
+            <p>
+              I am actively open to discussing Data Engineering internships, Machine Learning projects, competitive programming collaborations, or open-source software. Feel free to reach out via email or send a message below!
+            </p>
+            
+            <div class="contact-items">
+              <div class="contact-item-card">
+                <div class="item-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="item-text">
+                  <span class="label">Official Academic Email</span>
+                  <a href="mailto:nakul.siddhu_cs.aiml25@gla.ac.in" class="value text-highlight-email">nakul.siddhu_cs.aiml25@gla.ac.in</a>
+                </div>
+              </div>
+
+              <div class="contact-item-card">
+                <div class="item-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="item-text">
+                  <span class="label">Location</span>
+                  <span class="value">GLA University, Mathura, UP, India</span>
+                </div>
+              </div>
+
+              <div class="contact-item-card">
+                <div class="item-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </div>
+                <div class="item-text">
+                  <span class="label">Academic Status</span>
+                  <span class="value">2nd Year B.Tech CSE (AIML) • GLA University</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper reveal-right">
+            <form id="contact-form" class="contact-form">
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="form-name">Name</label>
+                  <input type="text" id="form-name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email</label>
+                  <input type="email" id="form-email" placeholder="your.email@example.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" placeholder="Data Engineering / Project Collaboration" required>
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" placeholder="Hi Nakul, I saw your portfolio and would like to discuss..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-full" id="form-submit-btn">
+                <span>Send Message to nakul.siddhu_cs.aiml25@gla.ac.in</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <p>&copy; <span id="current-year">2026</span> <strong>Nakul Siddhu</strong>. All rights reserved.</p>
+        <p class="footer-sub">Second Year B.Tech CSE (AIML) • GLA University, Mathura</p>
+        <p class="footer-mail"><a href="mailto:nakul.siddhu_cs.aiml25@gla.ac.in">nakul.siddhu_cs.aiml25@gla.ac.in</a></p>
+      </div>
+      <div class="footer-social-links">
+        <a href="resume.html" target="_blank" class="footer-social-btn" title="View / Print Resume" id="footer-resume">
+          📄 Resume
+        </a>
+        <a href="https://www.codechef.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="CodeChef" id="footer-codechef">
+          👨‍🍳 CodeChef
+        </a>
+        <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="LeetCode" id="footer-leetcode">
+          ⚡ LeetCode
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="GitHub">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="LinkedIn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Certificate Verification Modal Overlay -->
+  <div class="modal-overlay" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-cert-title">
+    <div class="modal-card">
+      <div class="modal-header-bar">
+        <div class="window-dots">
+          <span class="dot red" id="modal-close-dot"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <span class="title-bar-text">credential_verification.exe</span>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Modal">&times;</button>
+      </div>
+      <div class="modal-content">
+        <div class="verification-badge-container">
+          <div class="badge-ring">
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <span class="badge-status">VERIFIED CREDENTIAL</span>
+        </div>
+        
+        <h3 id="modal-cert-title">Certificate Name</h3>
+        <p class="modal-cert-subtitle" id="modal-cert-issuer">Issuing Organization</p>
+
+        <div class="verification-details-table">
+          <div class="detail-row">
+            <span class="detail-label">Status:</span>
+            <span class="detail-value status-active">Active / Valid Record</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Recipient:</span>
+            <span class="detail-value">Nakul Siddhu</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Organization:</span>
+            <span class="detail-value" id="modal-cert-org">GLA University</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Issue Date:</span>
+            <span class="detail-value" id="modal-cert-date">May 2026</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Credential ID:</span>
+            <span class="detail-value code" id="modal-cert-key">GLA-AZ900-8821</span>
+          </div>
+        </div>
+
+        <div class="modal-footer-cta">
+          <button class="btn btn-secondary" id="modal-action-close">Close</button>
+          <button class="btn btn-primary" id="modal-action-blockchain">
+            <span>Verify Check</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
